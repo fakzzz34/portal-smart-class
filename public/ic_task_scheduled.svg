@@ -1,0 +1,19 @@
+<svg width="31" height="30" viewBox="0 0 31 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="15.334" cy="15" r="15" fill="url(#paint0_radial_9478_40293)"/>
+<path d="M12.334 7.5V9.75" stroke="#C77516" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18.334 7.5V9.75" stroke="#C77516" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.95898 12.8164H21.709" stroke="#C77516" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.084 12.375V18.75C22.084 21 20.959 22.5 18.334 22.5H12.334C9.70898 22.5 8.58398 21 8.58398 18.75V12.375C8.58398 10.125 9.70898 8.625 12.334 8.625H18.334C20.959 8.625 22.084 10.125 22.084 12.375Z" stroke="#C77516" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18.1053 16.2734H18.112" stroke="#C77516" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18.1053 18.5234H18.112" stroke="#C77516" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.3299 16.2734H15.3366" stroke="#C77516" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.3299 18.5234H15.3366" stroke="#C77516" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.5545 16.2734H12.5612" stroke="#C77516" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.5545 18.5234H12.5612" stroke="#C77516" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<radialGradient id="paint0_radial_9478_40293" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(19.834 7.5) rotate(121.701) scale(19.9812)">
+<stop stop-color="#FFF5E9"/>
+<stop offset="1" stop-color="#F6A23F"/>
+</radialGradient>
+</defs>
+</svg>
